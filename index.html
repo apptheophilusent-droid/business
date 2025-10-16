@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern One‑Page Site</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav-container">
+      <div class="logo">MyBrand</div>
+      <div class="menu-toggle" id="menuToggle">&#9776;</div>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="container">
+      <h1>Welcome to MyBrand</h1>
+      <p>Clean, professional, and fully responsive websites</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>We are a modern web agency creating digital experiences that drive results. Our team is passionate about design, development, and innovation.</p>
+    </div>
+  </section>
+
+  <section id="services" class="section light-bg">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="cards">
+        <div class="card">🌐 Web Design</div>
+        <div class="card">⚙️ Development</div>
+        <div class="card">📈 SEO</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2>Testimonials</h2>
+      <blockquote>
+        "Working with MyBrand was an incredible experience. Highly recommended!"
+        <footer>— Happy Client</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="contact" class="section light-bg">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 MyBrand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
